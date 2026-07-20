@@ -5,6 +5,8 @@
 `/mobile`...), в хиро — анимация терминального boot-лога, ниже — бегущая
 строка со стеком технологий.
 
+<img width="1920" height="1080" alt="Снимок экрана 2026-07-20 165314" src="https://github.com/user-attachments/assets/e8e0e9d4-d0f5-46cf-b7e5-5e7cd569902e" />
+
 ## Запуск
 
 ```bash
